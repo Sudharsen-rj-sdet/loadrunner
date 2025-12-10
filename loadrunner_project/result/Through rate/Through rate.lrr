@@ -1,0 +1,33 @@
+[Scenario]
+Product=LoadRunner Controller
+Version=2023.0.0.0
+Path=Scenario4
+Subject=
+Result_file=C:\Users\Administrator\Desktop\Loadrunner project\result1\Through rate\Through rate.lrr
+Description=
+ResultName=Through rate
+Time_Zone=-19800
+Start_time=1765269631
+Daylight_Bias=0
+Stop_time=1765270279
+[Configuration]
+Public_local=1
+Is_mix=1
+Is_runner_file=0
+Runner_file=
+[Running_mode]
+Start_reason=By command
+Stop_reason=By a user
+[Data Collection]
+FullData=1
+[Scenario_summary]
+Scenario Type=Manual Scenario
+Goal Profile Name=Schedule 1
+Mode=Scenario Scheduling
+Scenario Duration=Start 20 Vusers simultaneously; Run for 00:10:00 (HH:MM:SS); Stop all Vusers simultaneously
+Load Behavior=Initialize each Vuser just before it runs
+Global Schedule=ST20;R600;SP20;
+[Scripts]
+demowebshop=C:\Users\Administrator\Desktop\Loadrunner project\demowebshop\demowebshop.usr
+[Scripts_types]
+demowebshop=Multi+QTWeb

@@ -1,0 +1,175 @@
+Start auto log messages stack - Iteration 2.	[MsgId: MMSG-10545]
+Login.c(11): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_47.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(11): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Login.c(11): web_submit_data("checkoutasguest") was successful, 9969 body bytes, 1171 header bytes  	[MsgId: MMSG-26386]
+Login.c(26): web_custom_request("upload_4") started  	[MsgId: MMSG-26355]
+Login.c(26): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+Login.c(26): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+Login.c(26): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 3.	[MsgId: MMSG-10545]
+AddToCart.c(34): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(34): web_url("cart_2") was successful, 9805 body bytes, 415 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(44): web_custom_request("upload_3") started  	[MsgId: MMSG-26355]
+AddToCart.c(44): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(44): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+AddToCart.c(44): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 4.	[MsgId: MMSG-10545]
+AddToCart.c(34): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(34): web_url("cart_2") was successful, 9805 body bytes, 415 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(44): web_custom_request("upload_3") started  	[MsgId: MMSG-26355]
+AddToCart.c(44): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(44): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+AddToCart.c(44): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 3.	[MsgId: MMSG-10545]
+HomePage.c(22): Notify: Transaction "homepage" ended with a "Pass" status (Duration: 2.7021 Wasted Time: 0.0025).	[MsgId: MMSG-16871]
+Ending action HomePage.	[MsgId: MMSG-15918]
+Starting action BuyItem.	[MsgId: MMSG-15919]
+BuyItem.c(4): Notify: Transaction "Buy Item" started.	[MsgId: MMSG-16999]
+BuyItem.c(6): web_add_auto_header("Accept-Language") started  	[MsgId: MMSG-26355]
+BuyItem.c(6): web_add_auto_header("Accept-Language") was successful  	[MsgId: MMSG-26392]
+BuyItem.c(9): lr_think_time: 2.00 seconds.	[MsgId: MMSG-15948]
+BuyItem.c(11): web_custom_request("upload") started  	[MsgId: MMSG-26355]
+BuyItem.c(11): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+BuyItem.c(11): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+BuyItem.c(11): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 2.	[MsgId: MMSG-10545]
+AddToCart.c(57): Resource "https://demowebshop.tricentis.com/Scripts/public.common.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(57): Resource "https://demowebshop.tricentis.com/Scripts/public.ajaxcart.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(57): Resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(57): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_47.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(57): ssl_handle_status encounter error : SSL_ERROR_SYSCALL, error id : 0  	[MsgId: MMSG-26000]
+AddToCart.c(57): Error -27776: [GENERAL_MSG_CAT_SSL_ERROR]read to host "demowebshop.tricentis.com" failed: [10054] Connection reset by peer
+This is probably because the SSL protocol version is not supported. Try switching the TLS/SSL version using "web_set_sockets_option" API.  	[MsgId: MERR-27776]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 6.	[MsgId: MMSG-10545]
+AddToCart.c(34): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(34): web_url("cart_2") was successful, 9805 body bytes, 415 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(44): web_custom_request("upload_3") started  	[MsgId: MMSG-26355]
+AddToCart.c(44): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(44): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+AddToCart.c(44): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 4.	[MsgId: MMSG-10545]
+AddToCart.c(11): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" in HTML "https://demowebshop.tricentis.com/cart"  	[MsgId: MMSG-26659]
+AddToCart.c(11): web_url("cart") was successful, 15658 body bytes, 977 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(21): web_custom_request("upload_2") started  	[MsgId: MMSG-26355]
+AddToCart.c(21): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(21): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+AddToCart.c(21): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 2.	[MsgId: MMSG-10545]
+BuyItem.c(36): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000204_simple-computer_125.jpeg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+BuyItem.c(36): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000201_build-your-own-expensive-computer_125.jpeg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+BuyItem.c(36): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000172_build-your-own-cheap-computer_125.jpeg" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+BuyItem.c(36): Warning -27794: Could not resolve address of host s7.addthis.com  	[MsgId: MWAR-27794]
+BuyItem.c(36): Error -27720: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/Scripts/jquery.magnific-popup.js". Set the "Step Timeout caused by resources is a warning" Runtime Setting to Yes/No to have this message as a warning/error, respectively  	[MsgId: MERR-27720]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 2.	[MsgId: MMSG-10545]
+BuyItem.c(24): Resource "https://demowebshop.tricentis.com/Scripts/jquery-migrate-1.2.1.min.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+BuyItem.c(24): Resource "https://demowebshop.tricentis.com/Scripts/public.common.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+BuyItem.c(24): Resource "https://demowebshop.tricentis.com/Scripts/public.ajaxcart.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+BuyItem.c(24): Resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+BuyItem.c(24): ssl_handle_status encounter error : SSL_ERROR_SYSCALL, error id : 0  	[MsgId: MMSG-26000]
+BuyItem.c(24): Error -27776: [GENERAL_MSG_CAT_SSL_ERROR]read to host "demowebshop.tricentis.com" failed: [10054] Connection reset by peer
+This is probably because the SSL protocol version is not supported. Try switching the TLS/SSL version using "web_set_sockets_option" API.  	[MsgId: MERR-27776]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 8.	[MsgId: MMSG-10545]
+AddToCart.c(34): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_47.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(34): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(34): web_url("cart_2") was successful, 9805 body bytes, 415 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(44): web_custom_request("upload_3") started  	[MsgId: MMSG-26355]
+AddToCart.c(44): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(44): To location "https://e2c87.gcp.gvt2.com/nel/"  	[MsgId: MMSG-26693]
+AddToCart.c(44): Error -27792: Failed to connect to server "e2c87.gcp.gvt2.com:443": [10060] Connection timed out  	[MsgId: MERR-27792]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 4.	[MsgId: MMSG-10545]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/Scripts/public.common.js" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/Scripts/public.ajaxcart.js" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/Plugins/Widgets.NivoSlider/Scripts/jquery.nivo.slider.js" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/logo.png" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Error -27721: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/"  	[MsgId: MERR-27721]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 4.	[MsgId: MMSG-10545]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000172_build-your-own-cheap-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000031_build-your-own-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000201_build-your-own-expensive-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000204_simple-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Error -27720: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/Scripts/jquery-1.10.2.min.js". Set the "Step Timeout caused by resources is a warning" Runtime Setting to Yes/No to have this message as a warning/error, respectively  	[MsgId: MERR-27720]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 8.	[MsgId: MMSG-10545]
+AddToCart.c(11): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" in HTML "https://demowebshop.tricentis.com/cart"  	[MsgId: MMSG-26659]
+AddToCart.c(11): web_url("cart") was successful, 15657 body bytes, 977 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(21): web_custom_request("upload_2") started  	[MsgId: MMSG-26355]
+AddToCart.c(21): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(21): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+AddToCart.c(21): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 9.	[MsgId: MMSG-10545]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000172_build-your-own-cheap-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000031_build-your-own-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000201_build-your-own-expensive-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000204_simple-computer_125.jpeg" in HTML "https://demowebshop.tricentis.com/"  	[MsgId: MMSG-26659]
+HomePage.c(10): Error -27720: Step download timeout (120 seconds) has expired when downloading resource "https://demowebshop.tricentis.com/Themes/DefaultClean/Content/styles.css". Set the "Step Timeout caused by resources is a warning" Runtime Setting to Yes/No to have this message as a warning/error, respectively  	[MsgId: MERR-27720]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 8.	[MsgId: MMSG-10545]
+AddToCart.c(11): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" in HTML "https://demowebshop.tricentis.com/cart"  	[MsgId: MMSG-26659]
+AddToCart.c(11): web_url("cart") was successful, 15657 body bytes, 977 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(21): web_custom_request("upload_2") started  	[MsgId: MMSG-26355]
+AddToCart.c(21): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(21): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+AddToCart.c(21): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 9.	[MsgId: MMSG-10545]
+AddToCart.c(11): Found resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" in HTML "https://demowebshop.tricentis.com/cart"  	[MsgId: MMSG-26659]
+AddToCart.c(11): web_url("cart") was successful, 15657 body bytes, 977 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(21): web_custom_request("upload_2") started  	[MsgId: MMSG-26355]
+AddToCart.c(21): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(21): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+AddToCart.c(21): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+
+Start auto log messages stack - Iteration 10.	[MsgId: MMSG-10545]
+AddToCart.c(34): Resource "https://demowebshop.tricentis.com/content/images/thumbs/0000224_141-inch-laptop_80.png" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+AddToCart.c(34): web_url("cart_2") was successful, 9805 body bytes, 415 header bytes  	[MsgId: MMSG-26386]
+AddToCart.c(44): web_custom_request("upload_3") started  	[MsgId: MMSG-26355]
+AddToCart.c(44): Redirecting "https://beacons.gcp.gvt2.com/domainreliability/upload" (redirection depth is 0)  	[MsgId: MMSG-26694]
+AddToCart.c(44): To location "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MMSG-26693]
+AddToCart.c(44): Error -26630: HTTP Status-Code=400 (Bad Request) for "https://beacons5.gvt3.com/domainreliability/upload-redirected"  	[MsgId: MERR-26630]
+End auto log messages stack.	[MsgId: MMSG-10544]
+
+

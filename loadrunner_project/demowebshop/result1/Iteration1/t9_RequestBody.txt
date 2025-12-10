@@ -1,0 +1,4 @@
+"{"entries":[{"http_response_code":200,"network_changed":false,"protocol":"HTTPS","quic_broken""
+":true,"request_age_ms":62122,"request_elapsed_ms":17,"sample_rate":0.05,"server_ip":"142.251.2"
+"22.168:443","status":"ok","url":"https://ssl.google-analytics.com/__utm.gif","was_proxied":fal"
+"se}],"reporter":"chrome"}"

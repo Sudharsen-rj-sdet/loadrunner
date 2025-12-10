@@ -1,0 +1,13 @@
+[t3]
+FileName1=t3.htm
+URL1=https://demowebshop.tricentis.com/notebooks
+Total=2
+RequestHeaderFile=t3_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t3_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_3.xml
+FileName2=t3_ico-arrow-r.gif
+URL2=https://demowebshop.tricentis.com/Themes/DefaultClean/Content/images/ico-arrow-r.gif
+[ProtocolInfo]
+ProtocolId=QTWeb

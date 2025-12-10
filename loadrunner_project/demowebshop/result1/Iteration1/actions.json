@@ -1,0 +1,126 @@
+[
+    {
+        "actionName": "HomePage",
+        "steps": [
+            {
+                "stepId": "STEP1",
+                "stepName": "Url: demowebshop.tricentis.com",
+                "infFile": "t1.inf",
+                "time": 1765259466626
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "homepage",
+                "rawStartTime": 1765259461390,
+                "rawEndTime": 1765259466642,
+                "thinkTime": 0.0,
+                "wastedTime": 0.2115781307220459
+            }
+        ]
+    },
+    {
+        "actionName": "BuyItem",
+        "steps": [
+            {
+                "stepId": "STEP2",
+                "stepName": "Url: notebooks",
+                "infFile": "t3.inf",
+                "time": 1765259467628
+            },
+            {
+                "stepId": "STEP3",
+                "stepName": "Url: 14.1-inch Laptop",
+                "infFile": "t4.inf",
+                "time": 1765259492871
+            },
+            {
+                "stepId": "STEP4",
+                "stepName": "Submit Data: 1",
+                "infFile": "t5.inf",
+                "time": 1765259493490
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "Buy Item",
+                "rawStartTime": 1765259466674,
+                "rawEndTime": 1765259493494,
+                "thinkTime": 0.0,
+                "wastedTime": 0.03995203971862793
+            }
+        ]
+    },
+    {
+        "actionName": "AddToCart",
+        "steps": [
+            {
+                "stepId": "STEP5",
+                "stepName": "Url: cart",
+                "infFile": "t6.inf",
+                "time": 1765259494233
+            },
+            {
+                "stepId": "STEP6",
+                "stepName": "Url: cart_2",
+                "infFile": "t8.inf",
+                "time": 1765259494769
+            },
+            {
+                "stepId": "STEP7",
+                "stepName": "Submit Data: cart_3",
+                "infFile": "t10.inf",
+                "time": 1765259496106
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "Add to Cart",
+                "rawStartTime": 1765259493526,
+                "rawEndTime": 1765259496120,
+                "thinkTime": 0.0,
+                "wastedTime": 0.04728293418884277
+            }
+        ]
+    },
+    {
+        "actionName": "Login",
+        "steps": [
+            {
+                "stepId": "STEP8",
+                "stepName": "Submit Data: checkoutasguest",
+                "infFile": "t11.inf",
+                "time": 1765259496965
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "login",
+                "rawStartTime": 1765259496152,
+                "rawEndTime": 1765259497169,
+                "thinkTime": 0.0,
+                "wastedTime": 0.014584779739379883
+            }
+        ]
+    },
+    {
+        "actionName": "Logout",
+        "steps": [
+            {
+                "stepId": "STEP9",
+                "stepName": "Url: logout",
+                "infFile": "t13.inf",
+                "time": 1765259498077
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "logout",
+                "rawStartTime": 1765259497200,
+                "rawEndTime": 1765259498086,
+                "thinkTime": 0.0,
+                "wastedTime": 0.013556957244873047
+            }
+        ]
+    }
+]

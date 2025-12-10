@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-IC:\Users\Administrator\Documents\VuGen\Scripts\demowebshop
+-IC:\Program Files (x86)\Micro Focus\LoadRunner\include
+-ec:\users\administrator\documents\vugen\scripts\demowebshop\\logfile.log
+c:\users\administrator\documents\vugen\scripts\demowebshop\\combined_demowebshop.c
+c:\users\administrator\documents\vugen\scripts\demowebshop\\pre_cci.c

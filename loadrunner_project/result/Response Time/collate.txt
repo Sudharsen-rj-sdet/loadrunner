@@ -1,0 +1,5 @@
+[Diagnostics]
+Status=-1
+[Collate Recovery]
+Scenario=C:\Users\Administrator\Documents\Controller\scenario\Response Time Criteria.lrs
+Completed=0

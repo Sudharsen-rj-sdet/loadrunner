@@ -1,0 +1,18 @@
+GET /logout HTTP/1.1
+Host: demowebshop.tricentis.com
+Connection: keep-alive
+sec-ch-ua: "Google Chrome";v="113", "Chromium";v="113", "Not-A.Brand";v="24"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: https://demowebshop.tricentis.com/cart
+Accept-Encoding: gzip, deflate, br
+Accept-Language: en-GB,en;q=0.9
+Cookie: ARRAffinity=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; ARRAffinitySameSite=aeff9384aa58dd80a06097da55d76e7a00364bf1f86c5304e8c691754ded5177; __utma=78382081.226834534.1765258020.1765258020.1765258020.1; __utmc=78382081; __utmz=78382081.1765258020.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); __utmt=1; NopCommerce.RecentlyViewedProducts=RecentlyViewedProductIds=31; NOPCOMMERCE.AUTH=926A1FF07975EA54F3E144C601811E6E3AE992BA6C9B6E62CD576EAD5B4B0E19341739AEA8285FA4AC937190796FAF32D8D817727690F2C3178A05BA7E94C73879FC37792E4506439C24ED3BEFE59E66DF6A1E8E5C6ACB3760284FE67DEEB9EE3FCBBC1D158DDB5F0FE23F6EDCBD7484FAD00314459967FF415A67BE7ECC7456BAC3680922F6223956141ED59D3FBC90E9D0B7835C350A6A44042788794F2530; Nop.customer=7361abfe-e9c0-4493-bcef-198e80977736; __utmb=78382081.6.10.1765258020
+

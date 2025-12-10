@@ -1,0 +1,33 @@
+[Scenario]
+Product=LoadRunner Controller
+Version=2023.0.0.0
+Path=C:\Users\Administrator\Documents\Controller\scenario\Response Time Criteria.lrs
+Subject=Response Time Criteria
+Result_file=C:\Users\Administrator\Desktop\Loadrunner project\result1\Response Time\Response Time.lrr
+Description=
+ResultName=Response Time
+Time_Zone=-19800
+Start_time=1765264997
+Daylight_Bias=0
+Stop_time=1765265972
+[Configuration]
+Public_local=1
+Is_mix=1
+Is_runner_file=0
+Runner_file=
+[Running_mode]
+Start_reason=By command
+Stop_reason=By a user
+[Data Collection]
+FullData=1
+[Scenario_summary]
+Scenario Type=Manual Scenario
+Goal Profile Name=Schedule 1
+Mode=Scenario Scheduling
+Scenario Duration=Start 10 Vusers: 1 every 00:00:10 (HH:MM:SS); Run for 00:10:00 (HH:MM:SS); Stop all Vusers: 1 every 00:00:30 (HH:MM:SS)
+Load Behavior=Initialize each Vuser just before it runs
+Global Schedule=ST10_1E10;R600;SP10_1E30;
+[Scripts]
+demowebshop=C:\Users\Administrator\Desktop\Loadrunner project\demowebshop\demowebshop.usr
+[Scripts_types]
+demowebshop=Multi+QTWeb
